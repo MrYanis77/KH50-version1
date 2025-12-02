@@ -99,7 +99,7 @@ body.dissolve-out {
   padding-top:80px;
 
   /* IMAGE DE FOND ACCUEIL */
-  background-image: url("https://github.com/MrYanis77/KH50-version1/blob/main/src/assets/stupa.jpg");
+  background-image: url("./src/assets/stupa.jpg");
   background-size: cover;
   background-position: center bottom;
   background-repeat: no-repeat;
